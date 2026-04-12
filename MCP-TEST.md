@@ -1,3 +1,4 @@
+## Car Data
 | Car | Type | Color | Year |
 | --- | --- | --- | --- |
 | Toyota | Sedan | Red | 2020 |
